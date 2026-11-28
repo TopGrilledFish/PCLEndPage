@@ -1,5 +1,5 @@
 # PCLEndPage
-**PCL2CE不会获得任何支持 因为他们很傻逼 一坨狗屎项目 仅支持访问**
+**PCL2 CE 不会获得任何Bug方面的支持 如果发现Bug请使用原版复现后再提交**
 - PCL2：`https://end.g-fish.dpdns.org/Custom.xaml`（WPF XAML）
 - PCL-CE：`https://end.g-fish.dpdns.org/Custom-CE.xaml`（Avalonia AXAML）
 
